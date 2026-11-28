@@ -26,7 +26,6 @@ DOMAIN-SUFFIX,pt.msftconnecttest.com
 DOMAIN-SUFFIX,ssrdog12.com
 DOMAIN-SUFFIX,movie-pilot.org
 DOMAIN-SUFFIX,picui.cn
-DOMAIN-SUFFIX,api.aws
 
 # 域名后缀匹配-Tracker地址
 DOMAIN-SUFFIX,tracker.m-team.cc
